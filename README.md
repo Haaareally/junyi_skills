@@ -6,8 +6,12 @@ Junyi 的技能集合，同一份内容可同时用于 Codex 和 Claude Code。�
 
 在要操作的项目根目录执行对应命令，然后开一个新会话：
 
-- **Codex**：`git clone https://github.com/Haaareally/junyi_skills.git .agents/skills`，用 `$技能名` 调用，如 `$robot-deployment 处理当前部署项目`。
-- **Claude Code**：`git clone https://github.com/Haaareally/junyi_skills.git .claude/skills`，用 `/技能名` 调用，如 `/robot-deployment 处理当前部署项目`。
+- **Codex**：
+  ```git clone https://github.com/Haaareally/junyi_skills.git .agents/skills```
+  用 `$技能名` 调用，如 `$robot-deployment 处理当前部署项目`。
+- **Claude Code**：
+  ```git clone https://github.com/Haaareally/junyi_skills.git .claude/skills```
+  用 `/技能名` 调用，如 `/robot-deployment 处理当前部署项目`。
 
 两份副本相互独立，分别 `git pull` 更新。更多选项和调用示例见下文[使用说明](#使用说明)。
 
