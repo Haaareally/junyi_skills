@@ -1,6 +1,7 @@
 ---
 name: update-codex
-description: 用于更新 Codex CLI 和共享后台服务，或排查升级后默认交互界面的 /model 菜单缺少目标模型。通过普通 codex 启动方式验证模型选择和当前会话状态。
+description: 用于更新 Codex CLI 和共享后台服务，或排查升级后默认交互界面的 /model 菜单缺少目标模型。通过普通 codex 启动方式验证模型选择和当前会话状态。 Use for updating the Codex CLI and its daemon, or a missing model in the /model menu.
+disable-model-invocation: true
 ---
 
 # 更新 Codex CLI 并验收模型菜单

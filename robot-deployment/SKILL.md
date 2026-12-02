@@ -1,6 +1,6 @@
 ---
 name: robot-deployment
-description: 用于机器人部署、配置、联调、故障排查和交付管理。用中文说明当前结论、验证范围与下一步，维护项目状态和问题主报告，按价值保留证据，区分临时调试、历史记录与当前操作指导，并核对模型任务适配及停止方式。用户要求使用 robot_deployment 或 robot-deployment 时也适用。
+description: 用于机器人部署、配置、联调、故障排查和交付管理。用中文说明当前结论、验证范围与下一步，维护项目状态和问题主报告，按价值保留证据，区分临时调试、历史记录与当前操作指导，并核对模型任务适配及停止方式。用户要求使用 robot_deployment 或 robot-deployment 时也适用。 Use for robot deployment, configuration, integration, debugging, safe stopping, and delivery.
 ---
 
 # robot_deployment

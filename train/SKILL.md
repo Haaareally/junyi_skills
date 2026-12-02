@@ -1,6 +1,6 @@
 ---
 name: train
-description: 用于机器学习模型的训练架构设计、训练程序开发、实验运行、续训与调参。用中文讲清特征语义和学习目标，按用户指定的 GPU ID 运行，管理实时进度、实验记录和训练项目文档。
+description: 用于机器学习模型的训练架构设计、训练程序开发、实验运行、续训与调参。用中文讲清特征语义和学习目标，按用户指定的 GPU ID 运行，管理实时进度、实验记录和训练项目文档。 Use for model training, fine-tuning, resuming runs, and hyperparameter tuning.
 ---
 
 # train

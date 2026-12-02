@@ -1,6 +1,6 @@
 ---
 name: survey-and-discuss
-description: 用于资料检索、跨方向调研、研究构思、技术路线比较与深入讨论。明确搜索目标时聚焦回答，开放构思时适度跨领域发散；筛选证据后用中文直白解释，并以独立研究者或工程师的判断推进讨论。用户要求使用 survey-and-discuss 时也适用。
+description: 用于资料检索、跨方向调研、研究构思、技术路线比较与深入讨论。明确搜索目标时聚焦回答，开放构思时适度跨领域发散；筛选证据后用中文直白解释，并以独立研究者或工程师的判断推进讨论。用户要求使用 survey-and-discuss 时也适用。 Use for literature search, research surveys, ideation, and technical comparison.
 ---
 
 # survey-and-discuss

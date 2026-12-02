@@ -1,6 +1,6 @@
 ---
 name: read-and-explain
-description: 用中文阅读和讲解论文、技术资料、算法与代码仓库。在需要理清问题和方法、按逻辑顺序解释架构、结合核心代码与必要数学原理进行讨论时使用。用户要求使用 read_and_explain 或 read-and-explain 时也适用。
+description: 用中文阅读和讲解论文、技术资料、算法与代码仓库。在需要理清问题和方法、按逻辑顺序解释架构、结合核心代码与必要数学原理进行讨论时使用。用户要求使用 read_and_explain 或 read-and-explain 时也适用。 Use for paper reading, architecture and algorithm explanation, and code walkthroughs.
 ---
 
 # read_and_explain
