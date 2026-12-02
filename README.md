@@ -1,6 +1,6 @@
 # junyi_skills
 
-Junyi 的 Codex 技能集合。每个技能放在独立目录中，可以分别维护和调用，无需安装脚本或额外配置。
+Junyi 的技能集合，同一份内容可同时用于 Codex 和 Claude Code。每个技能放在独立目录中，可以分别维护和调用；在项目里克隆即可使用，无需安装脚本。
 
 ## 目录结构
 
@@ -39,6 +39,8 @@ junyi_skills/
 - [update-codex](update-codex/SKILL.md)：用于更新 Codex CLI 和共享后台，排查升级后模型缺失，并从默认交互界面的 `/model` 和 `/status` 验收。
 
 ## 使用
+
+### Codex
 
 在要操作的项目根目录执行：
 
@@ -90,16 +92,37 @@ $model-train 根据当前项目讲清模型怎样从输入学到目标，整理�
 $update-codex 帮我检查升级后默认 /model 菜单为什么缺少目标模型。先核对 CLI、后台和登录状态，暂不重启。
 ```
 
+### Claude Code
+
+在要操作的项目根目录，再克隆一份到 `.claude/skills`。它和 `.agents/skills` 是两份独立的副本，互不依赖：
+
+```bash
+git clone https://github.com/Haaareally/junyi_skills.git .claude/skills
+```
+
+技能目录必须直接位于 `.claude/skills/` 下。Claude Code 不识别 `.claude/skills/junyi_skills/<技能>/` 这种多一层的结构，因此不要使用上面 Codex 的子目录方式。
+
+从项目根目录启动 Claude Code，用 `/技能名` 调用，斜杠后面的文字会作为本次要求传给技能：
+
+```text
+/robot-deployment 按照这个技能的规则处理当前机器人部署项目。
+```
+
+其他技能同理，把上面 Codex 示例中的 `$` 换成 `/` 即可。不输入命令时，Claude 也会根据 `description` 判断是否自动使用某个技能；`update-codex` 设置了 `disable-model-invocation: true`，只能手动调用。
+
+Claude Code 同样只在会话开始时读取各技能的名称和简介，选中某个技能后再读取完整规则。它不读取 `agents/openai.yaml`；`disable-model-invocation` 等字段只对 Claude Code 生效。详见 [Claude Code 技能说明](https://code.claude.com/docs/en/skills)。
+
 ## 更新与新增技能
 
-在项目根目录更新：
+在项目根目录分别更新两份副本：
 
 ```bash
 git -C .agents/skills pull --ff-only
+git -C .claude/skills pull --ff-only
 ```
 
-如果使用子目录方式，将命令中的路径改为 `.agents/skills/junyi_skills`。更新后开始新的 Codex 会话。
+如果 Codex 使用子目录方式，将第一条命令中的路径改为 `.agents/skills/junyi_skills`。更新后开始新的 Codex 或 Claude Code 会话。
 
-新增技能时，在本仓库根目录创建独立文件夹，并写入带有 `name` 和 `description` 的 `SKILL.md`。文件夹和技能名称保持一致，使用小写字母、数字和连字符。需要时再增加 `agents/openai.yaml`、参考资料或脚本，不创建空占位目录。
+新增技能时，在本仓库根目录创建独立文件夹，并写入带有 `name` 和 `description` 的 `SKILL.md`。文件夹和技能名称保持一致，使用小写字母、数字和连字符。需要时再增加 `agents/openai.yaml`（Codex 的界面信息）、Claude Code 专用的 frontmatter 字段、参考资料或脚本，不创建空占位目录。
 
 如果已经克隆过旧版 `robot_deployment`，先保存本地改动，再按上述集合结构迁移；迁移后保留一份有效的 `robot-deployment` 技能，避免重复发现。不要覆盖已有目录或直接删除尚未保存的文件。
