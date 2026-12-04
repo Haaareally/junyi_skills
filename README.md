@@ -50,9 +50,9 @@ junyi_skills/
 当前包含：
 
 - [model-train](model-train/SKILL.md)：用于模型训练、续训和调参。它按数据流讲清架构与特征含义，在指定显卡上运行，管理实时进度、实验日志和检查点。
-- [read-and-explain](read-and-explain/SKILL.md)：用中文讲解论文、架构和算法，结合核心代码与必要的数学原理。显示名称为 `read_and_explain`，通过 `$read-and-explain` 调用。
+- [read-and-explain](read-and-explain/SKILL.md)：用中文讲解论文、架构和算法。首轮先讲本质、要解决的问题和核心算法，公式、推导、代码与实验细节按需逐层展开。显示名称为 `read_and_explain`，通过 `$read-and-explain` 调用。
 - [robot-deployment](robot-deployment/SKILL.md)：机器人部署项目的中文进度说明、`LOG.md` 日志、文件管理、模型任务匹配、严重风险警告、安全终止与完整任务程序交付规则。
-- [survey-and-discuss](survey-and-discuss/SKILL.md)：目标明确时聚焦检索，开放构思时跨方向探索；审核证据后逐项讲清具体方法、核心机制与改进，最后简述实验效果，再横向比较并独立讨论。
+- [survey-and-discuss](survey-and-discuss/SKILL.md)：目标明确时聚焦检索，开放构思时跨方向探索；审核证据后逐项讲清具体方法、核心机制与改进，首轮讲到本质、核心流程和为什么有效，细节按需展开，再横向比较并独立讨论。
 - [update-codex](update-codex/SKILL.md)：用于更新 Codex CLI 和共享后台，排查升级后模型缺失，并从默认交互界面的 `/model` 和 `/status` 验收。
 
 ## 使用说明
