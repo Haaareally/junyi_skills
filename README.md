@@ -35,8 +35,6 @@ junyi_skills/
 │       └── openai.yaml
 ├── robot-deployment/
 │   ├── SKILL.md
-│   ├── references/
-│   │   └── readme-demo.md
 │   └── agents/
 │       └── openai.yaml
 ├── survey-and-discuss/
